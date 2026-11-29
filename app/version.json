@@ -1,6 +1,6 @@
 {
-  "version": "0.1.297",
+  "version": "0.1.298",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.297/AcrylicDimSetup.exe",
-  "notes": "標準サンプル測定履歴の一覧から複数行を選択して同時削除できる機能を追加（Ctrl/Shift+クリック・ドラッグ・複数選択モード・全選択／解除に対応し、削除ボタン・右クリックメニュー・Deleteキーから4桁パスワード確認後に共有正本・ローカル控えを一括削除）。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.298/AcrylicDimSetup.exe",
+  "notes": "共有フォルダの容量を大幅削減する改修を反映：改善用画像・標準サンプル画像・校正結果ミラー画像および校正撮影画像を共有フォルダへ保存せずローカル保持専用へ変更（校正JSON設定・標準サンプル寸法マスタ／判定履歴JSONは共有維持）、本番測定PNGの圧縮レベルを0→1（完全無劣化のまま約1/8）に変更、temporary/の生画像二重保存を解消し30日経過後の自動JPEG圧縮（品質85・JSON参照先自動更新）を追加。"
 }
