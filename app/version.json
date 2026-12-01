@@ -1,6 +1,6 @@
 {
-  "version": "0.1.298",
+  "version": "0.1.299",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.298/AcrylicDimSetup.exe",
-  "notes": "共有フォルダの容量を大幅削減する改修を反映：改善用画像・標準サンプル画像・校正結果ミラー画像および校正撮影画像を共有フォルダへ保存せずローカル保持専用へ変更（校正JSON設定・標準サンプル寸法マスタ／判定履歴JSONは共有維持）、本番測定PNGの圧縮レベルを0→1（完全無劣化のまま約1/8）に変更、temporary/の生画像二重保存を解消し30日経過後の自動JPEG圧縮（品質85・JSON参照先自動更新）を追加。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.299/AcrylicDimSetup.exe",
+  "notes": "個票ラベルの板厚・寸法行（例: 2t 800×800）を太字・最大サイズへ変更し、枚数表記を2段目右へ配置して視認性を向上しました。"
 }
