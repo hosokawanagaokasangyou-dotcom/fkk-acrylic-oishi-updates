@@ -1,6 +1,6 @@
 {
-  "version": "0.1.301",
+  "version": "0.1.302",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.301/AcrylicDimSetup.exe",
-  "notes": "Googleドライブ連携機能（Google Drive API v3・複数アカウント切替・容量上限/自動剪定対応）を設定画面の専用タブ「☁ Googleドライブ」として実装しました。データ同期方向は「実機 → Googleドライブ」「Googleドライブ → 他PC」の厳格な片方向制御とし、「この PC を本番として使う」を ON にする際はコピー不可の16桁ランダム数字の手入力確認を必須化して誤切替を防止しています。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.302/AcrylicDimSetup.exe",
+  "notes": "Googleドライブ連携を廃止し、社内共有フォルダ経由の逐次リレー転送（専用タブ「📦 実機データ取得」）へ刷新しました。他PCからの要求フラグ配置→実機バックグラウンド自動ポーリングによる小バッチ分割アップロード→ダウンロード完了確認→共有ドライブから即削除を全件完了まで自動繰り返し、実機側で削除されたファイルの削除同期（空フォルダ整理含む）にも対応しています。"
 }
