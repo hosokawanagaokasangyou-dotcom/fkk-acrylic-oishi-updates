@@ -1,6 +1,6 @@
 {
-  "version": "0.1.300",
+  "version": "0.1.301",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.300/AcrylicDimSetup.exe",
-  "notes": "標準サンプル履歴・測定履歴・校正履歴・データ収集/MSA・生産状況・出荷履歴・受注管理など履歴系閲覧の大幅高速化（キャッシュ化・並列走査・軽量幾何計算）および基準寸法/公差ズレ・画像リンク切れ・タイムアウト時フリーズ・MSA閉鎖時クラッシュ等の不具合を修正しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.301/AcrylicDimSetup.exe",
+  "notes": "Googleドライブ連携機能（Google Drive API v3・複数アカウント切替・容量上限/自動剪定対応）を設定画面の専用タブ「☁ Googleドライブ」として実装しました。データ同期方向は「実機 → Googleドライブ」「Googleドライブ → 他PC」の厳格な片方向制御とし、「この PC を本番として使う」を ON にする際はコピー不可の16桁ランダム数字の手入力確認を必須化して誤切替を防止しています。"
 }
