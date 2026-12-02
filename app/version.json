@@ -1,6 +1,6 @@
 {
-  "version": "0.1.302",
+  "version": "0.1.303",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.302/AcrylicDimSetup.exe",
-  "notes": "Googleドライブ連携を廃止し、社内共有フォルダ経由の逐次リレー転送（専用タブ「📦 実機データ取得」）へ刷新しました。他PCからの要求フラグ配置→実機バックグラウンド自動ポーリングによる小バッチ分割アップロード→ダウンロード完了確認→共有ドライブから即削除を全件完了まで自動繰り返し、実機側で削除されたファイルの削除同期（空フォルダ整理含む）にも対応しています。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.303/AcrylicDimSetup.exe",
+  "notes": "設定画面の「この PC を本番として使う」チェックボックスおよび旧本番PC引き継ぎ入力欄を、「📐 基準・精度」タブの標準サンプル欄から「🖨 帳票・機器」タブの「本番PC設定」セクションへ移動しました。"
 }
