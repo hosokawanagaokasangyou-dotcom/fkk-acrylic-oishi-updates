@@ -1,6 +1,6 @@
 {
-  "version": "0.1.299",
+  "version": "0.1.300",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.299/AcrylicDimSetup.exe",
-  "notes": "個票ラベルの板厚・寸法行（例: 2t 800×800）を太字・最大サイズへ変更し、枚数表記を2段目右へ配置して視認性を向上しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.300/AcrylicDimSetup.exe",
+  "notes": "標準サンプル履歴・測定履歴・校正履歴・データ収集/MSA・生産状況・出荷履歴・受注管理など履歴系閲覧の大幅高速化（キャッシュ化・並列走査・軽量幾何計算）および基準寸法/公差ズレ・画像リンク切れ・タイムアウト時フリーズ・MSA閉鎖時クラッシュ等の不具合を修正しました。"
 }
