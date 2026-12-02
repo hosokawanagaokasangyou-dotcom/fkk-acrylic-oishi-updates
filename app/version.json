@@ -1,6 +1,6 @@
 {
-  "version": "0.1.303",
+  "version": "0.1.304",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.303/AcrylicDimSetup.exe",
-  "notes": "設定画面の「この PC を本番として使う」チェックボックスおよび旧本番PC引き継ぎ入力欄を、「📐 基準・精度」タブの標準サンプル欄から「🖨 帳票・機器」タブの「本番PC設定」セクションへ移動しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.304/AcrylicDimSetup.exe",
+  "notes": "ビルド環境をPython 3.13(64-bit)へ切替えて長時間稼働時の履歴ダイアログ起動エラーを解消、FKK出荷予定表.xlsx等の既存Excel更新時のfitToPageエラーを修正、各種ダイアログ起動時間計測ログを追加"
 }
