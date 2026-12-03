@@ -1,6 +1,6 @@
 {
-  "version": "0.1.306",
+  "version": "0.1.307",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.306/AcrylicDimSetup.exe",
-  "notes": "「保存した校正を見る」でカメラ未接続・別カメラ環境の開発PCからも実機ミラー同期済みのレンズ校正・台形校正画像および判定メタ情報を正しく表示できるよう修正"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.307/AcrylicDimSetup.exe",
+  "notes": "「保存した校正を見る」および各種校正履歴ビューアのサマリ・場所ごとの精度・金尺補正結果・レンズ詳細（ゆがみの式比較含む）をすべて見やすい表形式へ統一"
 }
