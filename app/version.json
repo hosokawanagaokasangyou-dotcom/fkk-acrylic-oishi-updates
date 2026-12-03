@@ -1,6 +1,6 @@
 {
-  "version": "0.1.304",
+  "version": "0.1.305",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.304/AcrylicDimSetup.exe",
-  "notes": "ビルド環境をPython 3.13(64-bit)へ切替えて長時間稼働時の履歴ダイアログ起動エラーを解消、FKK出荷予定表.xlsx等の既存Excel更新時のfitToPageエラーを修正、各種ダイアログ起動時間計測ログを追加"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.305/AcrylicDimSetup.exe",
+  "notes": "測定速度・パフォーマンスタブでPCコンボボックスやフィルタ切替時に「応答なし」になる不具合を修正（テーブル一括更新・列幅計算の高速化）、「最新を再読込」をワーカースレッド化＋読込中オーバーレイ表示に対応"
 }
