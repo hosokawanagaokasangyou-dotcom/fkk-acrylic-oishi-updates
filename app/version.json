@@ -1,6 +1,6 @@
 {
-  "version": "0.1.308",
+  "version": "0.1.309",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.308/AcrylicDimSetup.exe",
-  "notes": "依頼書の納期変更に対応（同じ注文NOの依頼書をドロップした際に変更内容の確認ダイアログを表示し、4桁の数字入力で上書き適用・specs.json／出荷予定表／生産メモを自動同期）"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.309/AcrylicDimSetup.exe",
+  "notes": "非実機PCでの自動照合・帳票修正・検査成績書が本番測定実機の通常公差を参照するよう修正し、公差差による誤NG差し戻しを防止。ファイル移動時の重複JSON分裂防止と自動修復に対応"
 }
