@@ -1,6 +1,6 @@
 {
-  "version": "0.1.307",
+  "version": "0.1.308",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.307/AcrylicDimSetup.exe",
-  "notes": "「保存した校正を見る」および各種校正履歴ビューアのサマリ・場所ごとの精度・金尺補正結果・レンズ詳細（ゆがみの式比較含む）をすべて見やすい表形式へ統一"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.308/AcrylicDimSetup.exe",
+  "notes": "依頼書の納期変更に対応（同じ注文NOの依頼書をドロップした際に変更内容の確認ダイアログを表示し、4桁の数字入力で上書き適用・specs.json／出荷予定表／生産メモを自動同期）"
 }
