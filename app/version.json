@@ -1,6 +1,6 @@
 {
-  "version": "0.1.309",
+  "version": "0.1.310",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.309/AcrylicDimSetup.exe",
-  "notes": "非実機PCでの自動照合・帳票修正・検査成績書が本番測定実機の通常公差を参照するよう修正し、公差差による誤NG差し戻しを防止。ファイル移動時の重複JSON分裂防止と自動修復に対応"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.310/AcrylicDimSetup.exe",
+  "notes": "100mm方眼マス目検出による材質判別機能を追加（通常測定の不一致警告＋ログ＋音声案内、一時測定の保護紙厚ワンショット自動判別、標準サンプル・データ収集モードは判別対象外）"
 }
