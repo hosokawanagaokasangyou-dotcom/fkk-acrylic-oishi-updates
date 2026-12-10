@@ -1,6 +1,6 @@
 {
-  "version": "0.1.311",
+  "version": "0.1.312",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.311/AcrylicDimSetup.exe",
-  "notes": "測定後の控えラベル自動印刷を既定オフに変更し、設定画面（「プリンタ」）からオン／オフを切り替え・保存できるようにしました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.312/AcrylicDimSetup.exe",
+  "notes": "画面上部に「動画マニュアル」ボタンを追加し、共有フォルダ「資料」の通常測定者向け操作マニュアル動画（通常測定者向け_操作マニュアル.mp4）をアプリから直接再生できるようにしました。"
 }
