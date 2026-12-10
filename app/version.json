@@ -1,6 +1,6 @@
 {
-  "version": "0.1.310",
+  "version": "0.1.311",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.310/AcrylicDimSetup.exe",
-  "notes": "100mm方眼マス目検出による材質判別機能を追加（通常測定の不一致警告＋ログ＋音声案内、一時測定の保護紙厚ワンショット自動判別、標準サンプル・データ収集モードは判別対象外）"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.311/AcrylicDimSetup.exe",
+  "notes": "測定後の控えラベル自動印刷を既定オフに変更し、設定画面（「プリンタ」）からオン／オフを切り替え・保存できるようにしました。"
 }
