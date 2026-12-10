@@ -1,6 +1,6 @@
 {
-  "version": "0.1.314",
+  "version": "0.1.315",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.314/AcrylicDimSetup.exe",
-  "notes": "受注管理にソーティング機能（既定：納期が早い順・7種切替）と行への納期表示を追加しました。注文依頼の取り下げを投入者本人限定とし、あわせて開発者パスワードによる代理・強制取り下げ（個票発行済み・加工中・測定NG・完了を含む）にも対応しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.315/AcrylicDimSetup.exe",
+  "notes": "測定履歴の製品測定で測定結果画像を表示（元画像切替・過去履歴のオーバーレイ生成対応）しました。保護シートの印字文字やエッジ平行格子線による剥がれ誤検知を解消し、「実機からデータを取り込む」実行時に校正データも自動反映するよう統合（ヘッダーの旧とりこみボタン削除）しました。"
 }
