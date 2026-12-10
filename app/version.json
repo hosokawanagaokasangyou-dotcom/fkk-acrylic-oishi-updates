@@ -1,6 +1,6 @@
 {
-  "version": "0.1.312",
+  "version": "0.1.313",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.312/AcrylicDimSetup.exe",
-  "notes": "画面上部に「動画マニュアル」ボタンを追加し、共有フォルダ「資料」の通常測定者向け操作マニュアル動画（通常測定者向け_操作マニュアル.mp4）をアプリから直接再生できるようにしました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.313/AcrylicDimSetup.exe",
+  "notes": "通常測定で材料違いを検知した際、通常は「NGとする」ボタンで不合格終了し、例外解除には名前と4桁のランダム数字入力を求める確認画面を追加しました。あわせて通常測定者向けの操作マニュアル動画も最新仕様へ更新しました。"
 }
