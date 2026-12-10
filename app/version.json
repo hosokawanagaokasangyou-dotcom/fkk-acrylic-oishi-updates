@@ -1,6 +1,6 @@
 {
-  "version": "0.1.313",
+  "version": "0.1.314",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.313/AcrylicDimSetup.exe",
-  "notes": "通常測定で材料違いを検知した際、通常は「NGとする」ボタンで不合格終了し、例外解除には名前と4桁のランダム数字入力を求める確認画面を追加しました。あわせて通常測定者向けの操作マニュアル動画も最新仕様へ更新しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.314/AcrylicDimSetup.exe",
+  "notes": "受注管理にソーティング機能（既定：納期が早い順・7種切替）と行への納期表示を追加しました。注文依頼の取り下げを投入者本人限定とし、あわせて開発者パスワードによる代理・強制取り下げ（個票発行済み・加工中・測定NG・完了を含む）にも対応しました。"
 }
