@@ -1,6 +1,6 @@
 {
-  "version": "0.1.315",
+  "version": "0.1.316",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.315/AcrylicDimSetup.exe",
-  "notes": "測定履歴の製品測定で測定結果画像を表示（元画像切替・過去履歴のオーバーレイ生成対応）しました。保護シートの印字文字やエッジ平行格子線による剥がれ誤検知を解消し、「実機からデータを取り込む」実行時に校正データも自動反映するよう統合（ヘッダーの旧とりこみボタン削除）しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.316/AcrylicDimSetup.exe",
+  "notes": "帳票関連ダイアログ（受注管理・生産状況・出荷指示・出荷履歴・注文書確認・検査成績書・帳票修正・再発行）を開く際に、オフUI先読みと進捗バー付きプログレス表示を追加しました。"
 }
