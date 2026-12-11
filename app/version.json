@@ -1,6 +1,6 @@
 {
-  "version": "0.1.318",
+  "version": "0.1.319",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.318/AcrylicDimSetup.exe",
-  "notes": "検査成績書に確認ボタンを追加し、大石工場（実機PCと255.255.255.0同一サブネット）の「清水」「片岡」「配送」（PCユーザー名部分一致）の確認なしでは完了・出荷指示を出せないよう制御。分割出荷（加工中先行・分納）と再測定時の要再確認、実機IP自動記録にも対応。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.319/AcrylicDimSetup.exe",
+  "notes": "出荷指示済み（未出荷）・出荷履歴・生産状況（生産中／完了）・受注管理の各一覧および詳細パネルに「検査表確認」列・ステータス表示を追加し、確認者・確認日時・確認状況を一目で判別できるよう改善しました。"
 }
