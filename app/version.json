@@ -1,6 +1,6 @@
 {
-  "version": "0.1.316",
+  "version": "0.1.317",
   "installer": "AcrylicDimSetup.exe",
-  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.316/AcrylicDimSetup.exe",
-  "notes": "帳票関連ダイアログ（受注管理・生産状況・出荷指示・出荷履歴・注文書確認・検査成績書・帳票修正・再発行）を開く際に、オフUI先読みと進捗バー付きプログレス表示を追加しました。"
+  "installer_url": "https://github.com/hosokawanagaokasangyou-dotcom/fkk-acrylic-oishi-updates/releases/download/v0.1.317/AcrylicDimSetup.exe",
+  "notes": "複数枚同時配置・連続QR測定モード（オプション・既定オフ）を追加（専用開始/終了QR、稼働中ゴールド画面、自動終了タイマー既定60分、設定タブの専用QR印刷・A4 PDF保存UI）"
 }
